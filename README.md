@@ -2,6 +2,12 @@
 
 Full Stack Development – MT2 Practical Examination project built with **React.js (Vite)**, **Node.js**, **Express.js**, **MongoDB**, and **Mongoose**.
 
+
+## Live Deployment
+
+- **Frontend (Render):** https://fsd3-mt2-frontend-e5s9.onrender.com
+- **Backend API (Render):** https://fsd3-mt2-backend-rn58.onrender.com
+
 ## Features
 
 ### Module 1: Report a Lost or Found Item
